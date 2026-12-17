@@ -1,0 +1,39 @@
+Midground Builder – earlier versions
+=====================================
+
+The current version is described in readme.txt. Before 1.3.0 Midground was one paid plugin;
+since 1.3.0 the parts that need a licence are in Midground Pro.
+
+= 1.2.0 =
+* For AI agents: every step of building a Midground page is a WordPress ability (WordPress 6.9 or later) – read the catalog of elements, effects and library sections, find pictures, films and 3D models, make a page from library sections, add and change elements, add motion, and publish.
+* With the WordPress MCP Adapter plugin active, Midground has its own MCP server, "midground": Claude Code, Cursor, Codex and other MCP clients build pages as the WordPress user you choose, with that user's rights in the editor. What they save is cleaned exactly as the editor cleans it, every change is a revision, and a page someone has open in the editor is left alone. Publishing needs the right to publish.
+* WP-CLI: wp midground doc export, import, apply and catalog.
+* An agent skill in skills/midground, with how to connect Claude Code, Cursor and Codex and examples that work.
+* User guide: a new section on AI agents (MCP).
+* To keep agents out, leave the MCP Adapter switched off, or add add_filter( 'midground/abilities', '__return_false' ).
+
+= 1.1.1 =
+* Works with the theme you have: a page set to Full width now runs edge to edge between your theme's own header and footer – tested with Twenty Twenty-Five, Twenty Twenty-One, Astra, Kadence, GeneratePress and Hello Elementor – without the theme's title, sidebar or content column. It keeps its own background and the design's colours and font.
+* A section on any page: the Midground section block and the [midground id="…"] shortcode show a published component with its motion, 3D and styles – in the block editor, the classic editor, widgets and Elementor's Shortcode widget. Midground → Components shows each component's shortcode and has a New component button.
+* The page background and text colour from a page's settings now show on the published page, not only in the editor.
+* Headings take their colour from their Midground section, not from a theme's heading colour.
+* Popups: a video, YouTube or Vimeo film in a popup stops when the popup closes.
+* User guide: a new section on using Midground with another theme or page builder.
+
+= 1.1.0 =
+* New name: Midground (formerly Kulisse). Sites made with Kulisse 1.0 are moved over automatically.
+* New elements: icon box and icon boxes (with key figures that count up), reviews (manual, Google, Trustpilot), slider, countdown, logo band, moving text band, map, popup, announcement bar, form (five form plugins), booking, language switcher.
+* Background video with consent handling, and cooperation with cookie plugins.
+* Text editor with headings, formatting and colours on the page and in the settings; headings in text become their own elements.
+* Resize and spacing handles; per-screen-size settings marked with green dots; values that apply now shown in every field; sliders on number fields.
+* Google fonts copied to your own site; text reveal, hover effects and page transitions.
+* Header and footer created on first run and easy to find; a Site tab in the editor.
+* Search engine settings, WPML and Polylang, client mode, export and import, optional AI assistant, lighter pages without WooCommerce scripts where they are not needed, licence and updates.
+* Guided tour, Help menu and user guide in the editor. Six starter sites in Midground Demo Content.
+* Licence from the Midground website: the plugin from your account has your key built in and activates itself; the licence box shows your plan and websites; test and staging sites are free; when all websites are in use, remove one in your account or upgrade.
+* Header templates: "Stick to the top" now works on the site, and "Header over the first section" lays the header see-through over the page's first section until the page scrolls.
+* Titles in features, posts, plans, questions and large quotes follow the type settings; icons can be removed from icon boxes and features.
+* Fixes: overlay opacity, stray "0" in section settings, Design panel width, pinned scenes on phones and tablets; captions, quote roles and archive descriptions readable on dark backgrounds; WooCommerce stock text with enough contrast.
+
+= 1.0.0 =
+* First release.

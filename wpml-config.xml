@@ -1,0 +1,32 @@
+<wpml-config>
+	<!--
+		A translation starts as a copy of the Midground layout; its texts are then
+		translated in the Midground editor for that language.
+	-->
+	<custom-fields>
+		<custom-field action="copy-once">_midground_doc</custom-field>
+		<custom-field action="copy">_midground_enabled</custom-field>
+		<custom-field action="copy">_midground_template_type</custom-field>
+		<custom-field action="copy-once">_midground_conditions</custom-field>
+		<custom-field action="copy">_midground_priority</custom-field>
+		<custom-field action="ignore">_midground_css</custom-field>
+		<custom-field action="ignore">_midground_css_gen</custom-field>
+		<custom-field action="ignore">_midground_hash</custom-field>
+		<custom-field action="ignore">_midground_autosave</custom-field>
+		<custom-field action="ignore">_midground_original</custom-field>
+		<custom-field action="ignore">_midground_default_part</custom-field>
+		<custom-field action="ignore">_midground_noindex</custom-field>
+	</custom-fields>
+	<custom-types>
+		<custom-type translate="1">midground_template</custom-type>
+	</custom-types>
+	<admin-texts>
+		<key name="midground_globals">
+			<key name="colors">
+				<key name="*">
+					<key name="name" />
+				</key>
+			</key>
+		</key>
+	</admin-texts>
+</wpml-config>
